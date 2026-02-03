@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ahmed Al-Sersy
+# Licensed under the MIT License - see LICENSE file for details
+
 from fastapi import APIRouter, Depends, HTTPException, status
 from fastapi.responses import RedirectResponse
 from sqlalchemy.orm import Session

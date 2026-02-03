@@ -337,9 +337,15 @@ docker-compose logs api
 docker-compose restart api
 ```
 
+## Author
+
+**Ahmed Al-Sersy** ([@al-sersy](https://github.com/al-sersy))
+
 ## License
 
-MIT License - feel free to use this project for learning or production purposes.
+MIT License - Copyright (c) 2026 al-sersy
+
+See [LICENSE](LICENSE) file for details. Feel free to use this project for learning or production purposes.
 
 ## Contributing
 
@@ -353,3 +359,5 @@ Contributions welcome! Please:
 ---
 
 Built with ❤️ using FastAPI, PostgreSQL, and Redis
+
+**Copyright © 2026 Ahmed Al-Sersy. All rights reserved.**

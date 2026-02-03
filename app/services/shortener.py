@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ahmed Al-Sersy
+# Licensed under the MIT License - see LICENSE file for details
+
 import string
 import random
 from datetime import datetime, timedelta
